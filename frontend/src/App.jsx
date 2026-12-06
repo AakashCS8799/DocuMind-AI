@@ -9,7 +9,7 @@ import {
 } from "lucide-react";
 import "./App.css";
 
-const API_URL = "http://127.0.0.1:8000";
+const API_URL = "https://documind-ai-backend-l2zo.onrender.com";
 const TOKEN_KEY = "documind_token";
 
 /* API HELPER */

@@ -3,7 +3,7 @@ import React, { useState } from "react";
 import { Brain, Mail, Lock, User, Eye, EyeOff, Sparkles, LoaderCircle } from "lucide-react";
 import "./Auth.css";
 
-const API_URL = "http://127.0.0.1:8000";
+const API_URL = "https://documind-ai-backend-l2zo.onrender.com";
 
 function Auth({ onAuthenticated }) {
   const [isSignup, setIsSignup] = useState(false);
