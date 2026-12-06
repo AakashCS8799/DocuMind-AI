@@ -8,3 +8,4 @@ google-genai
 SQLAlchemy
 python-jose[cryptography]
 passlib[bcrypt]
+pwdlib[argon2]
