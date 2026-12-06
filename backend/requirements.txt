@@ -1,0 +1,10 @@
+
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
+PyMuPDF
+google-genai
+SQLAlchemy
+python-jose[cryptography]
+passlib[bcrypt]
